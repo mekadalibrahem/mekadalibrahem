@@ -23,6 +23,8 @@ Beyond my day work, I build open-source tools to fix the problems I hit myself: 
 
 🔧 **Open source:** I ship my OSS under the **[Aristonis organization →](https://github.com/aristonis)**
 
+🏛️ **Diwan:** my Java libraries (database, collections, contracts) live in the **[Diwan organization →](https://github.com/diwan-dev)**
+
 ### 📚 Learning Path
 
 The foundations I built through courses, exercises, and early builds (self-taught, largely via Elzero Web School):
